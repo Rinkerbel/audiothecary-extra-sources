@@ -24,6 +24,9 @@ its file.
 [How to write a source](https://github.com/Rinkerbel/Audiothecary/blob/main/sources/README.md) is in the repository of the app. Add a
 new one to the table above. Raise `version` with every change, because everyone who has the source is then asked to update.
 
+The tests are in `tests`. They need the code of the app in a folder `audiothecary` next to this one, and what it needs to run:
+`python -m pytest -q`.
+
 ## License
 
 [GNU General Public License](LICENSE), version 3 or later.
