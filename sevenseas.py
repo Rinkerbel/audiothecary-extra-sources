@@ -56,7 +56,7 @@ class SevenSeas(Source):
     needs = 1
     update_url = ("https://raw.githubusercontent.com/Rinkerbel/audiothecary-extra-sources/main/"
                   "sevenseas.py")
-    about = "The audiobooks of Seven Seas. No chapter names."
+    about = "The audiobooks of Seven Seas"
     icon = "https://sevenseasentertainment.com/wp-content/uploads/2017/04/cropped-SS-1-180x180.jpg"
     gives = ("title", "author", "narrator", "series", "part", "DATE", "PUBLISHER", "DESCRIPTION", "cover")
     hosts = (SITE,)

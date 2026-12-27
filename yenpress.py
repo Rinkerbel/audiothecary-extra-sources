@@ -18,7 +18,7 @@ class YenPress(Source):
     needs = 1
     update_url = ("https://raw.githubusercontent.com/Rinkerbel/audiothecary-extra-sources/main/"
                   "yenpress.py")
-    about = "The audiobooks of Yen Audio. No lengths or chapter names."
+    about = "The audiobooks of Yen Audio"
     icon = "https://yenpress.com/images/favicon.png"
     gives = ("title", "author", "narrator", "series", "part", "GENRE", "DATE", "PUBLISHER", "ISBN",
              "DESCRIPTION", "cover")
